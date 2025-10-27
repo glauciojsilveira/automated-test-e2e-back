@@ -1,0 +1,19 @@
+{
+  "name": "api_trello",
+  "version": "1.0.0",
+  "description": "Projeto teste api trello por Glaucio Jose Silveira QA especialista",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "api",
+    "trello"
+  ],
+  "author": "Glaucio Jose Silveira",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
